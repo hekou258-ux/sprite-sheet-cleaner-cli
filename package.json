@@ -1,0 +1,36 @@
+{
+  "name": "sprite-sheet-cleaner-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to strip baked AI fake checkerboards (edge-in flood fill), align 2D sprite foot baselines, and export Godot 4 SpriteFrames .tres & TexturePacker JSON.",
+  "type": "module",
+  "bin": {
+    "sprite-sheet-cleaner": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "spritesheet",
+    "sprite-sheet",
+    "gamedev",
+    "godot",
+    "unity",
+    "phaser",
+    "pixel-art",
+    "checkerboard",
+    "2d-animation",
+    "cli"
+  ],
+  "license": "MIT",
+  "homepage": "https://spritesheetcutter.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hekou258-ux/sprite-sheet-cleaner-cli.git"
+  }
+}
